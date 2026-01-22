@@ -18,6 +18,7 @@ class WelcomeCog(commands.Cog):
 
     @commands.Cog.listener()
     async def on_member_join(self, member: discord.Member):
+        print("JOIN EVENT FIRED:", member.name, "in", member.guild.name)
         cfg = self.config
         # Assign roles
         if cfg.auto_role_ids:
